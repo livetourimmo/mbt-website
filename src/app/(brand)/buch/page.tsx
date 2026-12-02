@@ -22,10 +22,12 @@ export const metadata: Metadata = {
 export default function BuchPage() {
   return (
     <div className="register-organic">
-      {/* Einstieg: Titel links, Buch rechts. Die Mockups haben weissen Grund,
-          mix-blend-multiply legt sie nahtlos auf die Seitenfarbe. */}
-      <section className="mx-auto grid max-w-7xl gap-10 px-6 py-16 md:grid-cols-12 md:items-center md:gap-8 md:px-10 md:py-24">
-        <div className="md:col-span-6">
+      {/* Einstieg: Titel links, Buch rechts (unter lg untereinander). Die Mockups
+          haben weissen Grund, mix-blend-multiply legt sie nahtlos auf die Seitenfarbe.
+          overflow-x-clip: Auf dem Handy ragt der weisse Fotorand und beim Aufschlagen
+          der Umschlag über den Bildschirm hinaus, ohne seitlich zu scrollen. */}
+      <section className="mx-auto grid max-w-7xl grid-cols-1 gap-10 overflow-x-clip px-6 py-16 md:px-10 md:py-24 lg:grid-cols-12 lg:items-center lg:gap-8">
+        <div className="lg:col-span-6">
           <p className="hero-kicker text-[17px] text-ink-soft">Das Buch von Markus Tappolet</p>
           <h1 className="hero-title mt-4 text-[3rem] leading-[1] text-ink md:text-[5rem]">
             <SplitWords text="Lebendige Führung" />
@@ -35,8 +37,12 @@ export default function BuchPage() {
             wirken?
           </p>
         </div>
-        <div className="img-reveal relative mx-auto aspect-[1600/1846] w-full max-w-md bg-paper md:col-span-6 md:max-w-none">
-          <BookPreview />
+        {/* Unter lg grösser als die Spalte: Der weisse Fotorand darf überstehen,
+            dafür wird das Cover fast bildschirmbreit und die Leseprobe lesbar. */}
+        <div className="-mt-10 -mb-2 flex justify-center lg:col-span-6 lg:my-0">
+          <div className="img-reveal relative aspect-[1600/1846] w-[min(140vw,640px)] shrink-0 bg-paper lg:w-full lg:max-w-none">
+            <BookPreview />
+          </div>
         </div>
       </section>
 
