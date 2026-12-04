@@ -93,7 +93,7 @@ export default function CoachingPage() {
             alt="Markus Tappolet steht im Polo-Shirt unter einem grossen Baum, dahinter Wiesen und Berge."
             fill
             priority
-            sizes="100vw"
+            sizes="(max-aspect-ratio: 3/2) 150vh, 100vw"
             className="object-cover object-[76%_8%]"
           />
         }

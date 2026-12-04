@@ -44,7 +44,7 @@ export default function Home() {
             alt="Markus Tappolet sitzt zweimal auf derselben Bank unter einem Baum: links im Anzug für Consulting, rechts im Polo-Shirt für Coaching."
             fill
             priority
-            sizes="100vw"
+            sizes="(max-aspect-ratio: 3/2) 150vh, 100vw"
             className="object-cover object-[50%_15%]"
           />
         </div>
@@ -65,7 +65,7 @@ export default function Home() {
               alt=""
               fill
               priority
-              sizes="100vw"
+              sizes="(max-aspect-ratio: 3/2) 150vh, 100vw"
               className={`object-cover ${door.mobileFocus}`}
             />
           </div>

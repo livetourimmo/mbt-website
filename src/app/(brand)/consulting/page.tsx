@@ -101,7 +101,7 @@ export default function ConsultingPage() {
             alt="Markus Tappolet steht im Anzug unter einem grossen Baum und blickt über die Landschaft zu den Bergen."
             fill
             priority
-            sizes="100vw"
+            sizes="(max-aspect-ratio: 3/2) 150vh, 100vw"
             className="object-cover object-[74%_12%]"
           />
         }

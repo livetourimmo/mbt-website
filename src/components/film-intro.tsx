@@ -26,7 +26,7 @@ export default function FilmIntro({ onDone }: { onDone: () => void }) {
         aria-hidden
         fill
         priority
-        sizes="100vw"
+        sizes="(max-aspect-ratio: 3/2) 150vh, 100vw"
         className="object-cover [animation:film-walk_7s_ease-in-out_forwards]"
       />
       <Image
@@ -34,7 +34,7 @@ export default function FilmIntro({ onDone }: { onDone: () => void }) {
         alt=""
         aria-hidden
         fill
-        sizes="100vw"
+        sizes="(max-aspect-ratio: 3/2) 150vh, 100vw"
         className="object-cover opacity-0 [animation:film-sit_7s_ease-in-out_forwards]"
       />
       <div
