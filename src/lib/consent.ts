@@ -4,9 +4,14 @@
  * Einwilligung für Google Analytics. Die Wahl liegt im localStorage des
  * Besuchers (technisch nötig, um sie sich zu merken; kein Tracking).
  * Ohne gesetzte Mess-ID gibt es nichts einzuwilligen: dann kein Banner.
+ *
+ * GA_ID ist entweder ein Google-Tag-Manager-Container (GTM-…), in dem
+ * Google Analytics hinterlegt ist, oder direkt eine GA4-Mess-ID (G-…).
+ * Die ID ist ohnehin öffentlich (steht im Quelltext jeder Seite) und darf
+ * darum hier stehen; NEXT_PUBLIC_GA_ID in Vercel überschreibt sie.
  */
 
-export const GA_ID = process.env.NEXT_PUBLIC_GA_ID ?? "";
+export const GA_ID = process.env.NEXT_PUBLIC_GA_ID || "GTM-PJ3WJMJ9";
 
 export type Consent = "granted" | "denied";
 
