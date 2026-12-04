@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { Newsreader, Sora, Work_Sans } from "next/font/google";
 import "./globals.css";
 import { MAIN_URL } from "@/lib/site";
+import CookieBanner from "@/components/cookie-banner";
+import Analytics from "@/components/analytics";
 
 const sora = Sora({
   variable: "--font-sora",
@@ -49,6 +51,8 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
     >
       <body className="min-h-full flex flex-col font-body text-ink bg-paper">
         {children}
+        <CookieBanner />
+        <Analytics />
       </body>
     </html>
   );

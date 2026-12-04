@@ -49,18 +49,43 @@ export default function DatenschutzPage() {
         </p>
       </Abschnitt>
 
-      <Abschnitt id="cookies" titel="Cookies, Tracking und eingebundene Inhalte">
+      <Abschnitt id="cookies" titel="Cookies und Google Analytics">
         <p>
-          Diese Website verwendet keine Cookies und speichert auch sonst nichts
-          in Ihrem Browser. Es gibt keine Besucherstatistik, keine Analyse- oder
-          Werbedienste und kein Profiling. Darum erscheint auch kein
-          Cookie-Hinweis.
+          Mit Ihrer Einwilligung verwende ich Google Analytics, einen
+          Webanalysedienst von Google. Er zeigt mir, welche Seiten wie oft
+          gelesen werden, woher Besucherinnen und Besucher kommen (etwa über
+          eine Suchmaschine oder einen Link) und mit welchen Geräten sie die
+          Website nutzen. So kann ich die Website verbessern.
+        </p>
+        <p>
+          Google Analytics wird erst geladen, wenn Sie im Cookie-Hinweis auf
+          «Akzeptieren» klicken. Vorher werden keine Daten an Google übermittelt
+          und keine Cookies gesetzt. Nach Ihrer Zustimmung setzt Google Cookies
+          (Namen beginnend mit «_ga»), die Ihren Browser bei weiteren Besuchen
+          wiedererkennen; sie werden höchstens zwei Jahre gespeichert. Dabei
+          werden insbesondere die aufgerufenen Seiten, Datum und Uhrzeit,
+          ungefährer Standort (Land, Region), Gerät, Browser und die
+          verweisende Website erfasst. Google Analytics speichert keine
+          IP-Adressen. Werbefunktionen und Google Signals sind ausgeschaltet;
+          die Auswertung dient nicht der Werbung. In Google Analytics werden die
+          Daten spätestens nach 14 Monaten gelöscht.
+        </p>
+        <p>
+          Anbieter ist Google Ireland Limited, Gordon House, Barrow Street,
+          Dublin 4, Irland. Die Daten können auch an Google LLC in den USA
+          übermittelt werden (siehe «Bekanntgabe ins Ausland»).
+        </p>
+        <p>
+          Sie können Ihre Einwilligung jederzeit widerrufen oder neu erteilen:
+          über «Cookie-Einstellungen» unten auf jeder Seite. Ihre Wahl wird
+          dafür im Speicher Ihres Browsers abgelegt. Darüber hinaus setzt diese
+          Website keine Cookies.
         </p>
         <p>
           Schriften, Bilder und Videos werden direkt von dieser Website
-          ausgeliefert. Es werden keine Inhalte von Drittanbietern wie Google
-          Fonts, YouTube oder Kartendiensten eingebunden, die beim Seitenaufruf
-          Daten über Sie erhalten könnten.
+          ausgeliefert. Abgesehen von Google Analytics nach Ihrer Einwilligung
+          werden keine Inhalte von Drittanbietern wie Google Fonts, YouTube
+          oder Kartendiensten eingebunden.
         </p>
       </Abschnitt>
 
@@ -117,8 +142,9 @@ export default function DatenschutzPage() {
 
       <Abschnitt titel="Bekanntgabe ins Ausland">
         <p>
-          Vercel und Resend haben ihren Sitz in den USA. Ihre Angaben können
-          deshalb auch dort bearbeitet werden. Die Bekanntgabe stützt sich auf
+          Vercel und Resend haben ihren Sitz in den USA, Google bearbeitet
+          Daten aus Google Analytics auch dort. Ihre Angaben können deshalb in
+          den USA bearbeitet werden. Die Bekanntgabe stützt sich auf
           das Swiss-U.S. Data Privacy Framework, soweit der Anbieter danach
           zertifiziert ist, und im Übrigen auf die
           Standarddatenschutzklauseln, die Bestandteil der Verträge mit diesen

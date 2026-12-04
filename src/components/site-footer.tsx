@@ -6,6 +6,7 @@ import type { Segment } from "@/lib/segment";
 import { SEGMENT_META, resolveSegmentFromPath } from "@/lib/segment";
 import LogoMark from "@/components/logo-mark";
 import CtaButton from "@/components/cta-button";
+import { GA_ID, openConsentSettings } from "@/lib/consent";
 
 // Seiten mit eigenem Abschluss bekommen kein zusätzliches CTA-Band.
 const NO_CTA_BAND = ["/kennenlerngespraech", "/lebendige-fuehrung"];
@@ -110,9 +111,20 @@ export default function SiteFooter({ segment: initialSegment }: { segment: Segme
       </div>
 
       <div className="border-t border-paper/10">
-        <p className="mx-auto max-w-7xl px-6 py-6 text-[13px] text-paper/50 md:px-10">
-          © {new Date().getFullYear()} {meta.brand}, Markus Tappolet · {meta.domain}
-        </p>
+        <div className="mx-auto flex max-w-7xl flex-wrap items-center justify-between gap-x-6 gap-y-2 px-6 py-6 text-[13px] text-paper/50 md:px-10">
+          <p>
+            © {new Date().getFullYear()} {meta.brand}, Markus Tappolet · {meta.domain}
+          </p>
+          {GA_ID && (
+            <button
+              type="button"
+              onClick={openConsentSettings}
+              className="transition-colors hover:text-paper"
+            >
+              Cookie-Einstellungen
+            </button>
+          )}
+        </div>
       </div>
     </footer>
   );
